@@ -3,11 +3,11 @@ function validar(){
     var clave= document.getElementById("clave").value;
 
     if (usu=="geroball" && clave=="1234"){
-        window.location.href="sistema.html";
+        window.location.href="sistema2.html";
 
     }else{
 
-        alert("Usuario o contraseña invalidos");
+        window.location.href="sistema.html";
     }
 }
 function limpiar() {
@@ -24,16 +24,22 @@ function afiliar() {
     document.getElementById("fecha").value ="";
 
     if (ema == "geroball2007@gmail.com") {
-        document.getElementById("resultado2").textContent = "ESTE EMAIL YA ESTÁ REGISTRADO";
+        alert("ESTE EMAIL YA ESTÁ REGISTRADO");
     } else {
-        document.getElementById("resultado2").textContent = "PERFIL MUSICAL CREADO";
+        window.location.href= "sistema2.html";
     }
+}
+function limpiarperfil() {
+    document.getElementById("nombre").value = "";
+    document.getElementById("apellido").value = "";
+    document.getElementById("edad").value = "";
+    document.getElementById("email").value = "";
+    document.getElementById("fecha").value = "";
 }
 function recomendar() {
     var ani = document.getElementById("animo").value;
     var ti = document.getElementById("tipo").value;
 
-    // FELIZ (1)
     if (ani == "1" && ti == "1") {
         document.getElementById("resultado3").innerHTML =
             "Te recomendamos esta playlist de pop alegre <br><a href='https://open.spotify.com/playlist/4YksPqGpUBQr3I2RmBgCQ6?si=4bdd4ac1f7954f2b' target='_blank'>Abrir playlist en Spotify</a>";
@@ -55,7 +61,6 @@ function recomendar() {
             "Te recomendamos esta playlist de indie alegre <br><a href='https://open.spotify.com/playlist/37i9dQZF1DX9c9fpd0lxJ5?si=Gv_RAh40SV2_1idfsrzkxA' target='_blank'>Abrir playlist en Spotify</a>";
     }
 
-    // TRISTE (2)
     if (ani == "2" && ti == "1") {
         document.getElementById("resultado3").innerHTML =
             "Te recomendamos esta playlist de pop emotivo <br><a href='https://open.spotify.com/album/1lBfzxvkqBOdJyivL4Hm3X?si=R8OcjYUzT8aRSUxEpCxZ_w' target='_blank'>Abrir playlist en Spotify</a>";
@@ -77,7 +82,6 @@ function recomendar() {
              "Te recomendamos esta playlist de indie emotivo <br><a href='https://open.spotify.com/playlist/37i9dQZF1DWVV27DiNWxkR?si=iC874GmIQSKCgynhY-TaXw' target='_blank'>Abrir playlist en Spotify</a>";
     }
 
-    // CONCENTRADO (3)
     if (ani == "3" && ti == "1") {
         document.getElementById("resultado3").innerHTML =
             "Te recomendamos esta playlist de pop para concentrarte mejor <br><a href='https://open.spotify.com/album/0y2GsYDGunuw1hgbBxvEx2?si=mI1rrNUbSOuhFpukjJ7imw' target='_blank'>Abrir playlist en Spotify</a>";
@@ -99,7 +103,6 @@ function recomendar() {
              "Te recomendamos esta playlist indie para concentrarte mejor <br><a href='https://open.spotify.com/album/3zsBdZUlN3NEG8X1HNhQYX?si=O8FB0ZgVQCShNbu0SkDGfg' target='_blank'>Abrir playlist en Spotify</a>";
     }
 
-    // RELAJADO (4)
     if (ani == "4" && ti == "1") {
         document.getElementById("resultado3").innerHTML =
             "Te recomendamos esta playlist de pop furioso para descargarte <br><a href='https://open.spotify.com/album/4ocARqhdwdbytVYzcqibdE?si=crjkCMIeQd2whxyggReeUg' target='_blank'>Abrir playlist en Spotify</a>";
@@ -114,14 +117,13 @@ function recomendar() {
     }
     if (ani == "4" && ti == "4") {
         document.getElementById("resultado3").innerHTML =
-            "Te recomendamos esta playlist de electronica furiosa para descargarte <br><a href='https://open.spotify.com/playlist/XXXXXXX' target='_blank'>Abrir playlist en Spotify</a>";
+            "Te recomendamos esta playlist de electronica furiosa para descargarte <br><a href='https://open.spotify.com/playlist/37i9dQZF1EIcLfqQ6OjakE?si=uAk02trVRe-phLLNWqNssg' target='_blank'>Abrir playlist en Spotify</a>";
     }
     if (ani == "4" && ti == "5") {
         document.getElementById("resultado3").innerHTML =
             "Te recomendamos esta playlist de indie furioso para descargarte <br><a href='https://open.spotify.com/playlist/37i9dQZF1EIcLfqQ6OjakE?si=ldeR56xHTEeWsWFUJMbb8g' target='_blank'>Abrir playlist en Spotify</a>";
     }
 
-    // CON ENERGÍA (5)
     if (ani == "5" && ti == "1") {
         document.getElementById("resultado3").innerHTML =
             "Te recomendamos esta playlist de pop romantico <br><a href='https://open.spotify.com/playlist/37i9dQZF1DX50QitC6Oqtn?si=EbkZ5z2dRoiiWAqbzchClw' target='_blank'>Abrir playlist en Spotify</a>";
